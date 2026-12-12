@@ -1,0 +1,43 @@
+:root {
+  /* The catalogue room: steel-grey stacks, white index stock with pale blue ruling. */
+  --ground: #e8ebee;
+  --board: #fcfcf8;
+  --board-2: #e3e7ea;
+  --rule: #7b848c;
+  --rule-2: #c4cbd1;
+  --rule-3: #dfe4e8;
+  --ruling: #c5d9e8;
+
+  /* Typewriter ribbon. */
+  --ink: #1e2226;
+  --ink-2: #4a5259;
+  --ink-3: #697178;
+
+  /* The cabinet: dark oak with brass label holders. */
+  --oak: #3f2d1f;
+  --oak-2: #57402d;
+  --sign-text: #fcfcf8;
+  --brass: #a8863a;
+  --brass-tint: #efe3c4;
+  /* Selection and followed items: a grey tint with an ink outline, never a state colour. */
+  --lit: #d6dde3;
+
+  /* Each colour owns one meaning: red for runaway labels, blue for the rules and the counts after them. */
+  --red: #b8322a;
+  --red-tint: #f6dcd8;
+  --blue: #1f4e8c;
+  --blue-tint: #dbe5f2;
+
+  --sans: 'Libre Franklin', 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'Courier Prime', 'Courier New', ui-monospace, monospace;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+
+  --bar-h: 56px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}

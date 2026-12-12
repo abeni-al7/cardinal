@@ -48,6 +48,8 @@ const esc = (v: string) => v.replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace
 
 export function toShared(r: Report, title: string): SharedCase | string {
   if (r.counts.series > SHARE_SERIES_LIMIT) return `Pages over ${SHARE_SERIES_LIMIT.toLocaleString('en-GB')} series cannot be shared yet`
+  const odd = r.parsed.families.find((f) => !/^[a-zA-Z_:][a-zA-Z0-9_:]*$/.test(f.name) || f.series.some((s) => !/^[a-zA-Z_:][a-zA-Z0-9_:]*$/.test(s.name)))
+  if (odd) return `Metric names outside the classic form (${odd.name}) cannot be shared yet`
   const lines: string[] = []
   for (const f of r.parsed.families) {
     // One numbering per family and label, so distinct values stay distinct.
@@ -71,11 +73,12 @@ export function toShared(r: Report, title: string): SharedCase | string {
   return { v: 1, title: title.trim().slice(0, 120), text: lines.join('\n') + '\n', fleet: r.fleet }
 }
 
-export function checkShared(x: unknown): SharedCase | null {
-  if (!x || typeof x !== 'object') return null
+export function checkShared(x: unknown): SharedCase {
+  if (!x || typeof x !== 'object') throw new Error('not an object')
   const c = x as Record<string, unknown>
   const fleet = c.fleet as Record<string, unknown> | undefined
-  if (c.v !== 1 || typeof c.title !== 'string' || typeof c.text !== 'string' || !fleet || typeof fleet.targets !== 'number') return null
-  if (fleet.price !== undefined && typeof fleet.price !== 'number') return null
+  if (c.v !== 1 || typeof c.title !== 'string' || typeof c.text !== 'string' || !fleet || typeof fleet.targets !== 'number') throw new Error('missing fields')
+  if (fleet.price !== undefined && typeof fleet.price !== 'number') throw new Error('price is not a number')
+  if (c.text.length > 2_000_000 || c.title.length > 120) throw new Error('too large')
   return { v: 1, title: c.title, text: c.text, fleet: { targets: fleet.targets, ...(typeof fleet.price === 'number' ? { price: fleet.price } : {}) } }
 }
