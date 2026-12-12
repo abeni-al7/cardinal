@@ -19,7 +19,7 @@ A Docker web service from this repository: context `projects/cardinal/server`, D
 | `TTL_DAYS` | optional, default 30 |
 | `SHARES_PER_HOUR` | optional, default 20 |
 | `READS_PER_MINUTE` | optional, default 120 |
-| `MAX_BODY_KB` | optional, default 64 |
+| `MAX_BODY_KB` | optional, default 2560 (shared pages can hold up to 20,000 series) |
 
 Without `DATABASE_URL` the server keeps links in memory, which is how it runs locally and in tests.
 
