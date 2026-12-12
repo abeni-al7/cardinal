@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { thousands, SHAPE_TEXT, type Counts, type FamilyStat, type Report } from '@cardinal/core'
 import { afterCounts, ALWAYS, depth, drawerCode, MAX_DRAWERS, runaway, SMALL } from '../lib/view.ts'
 
@@ -46,17 +47,29 @@ export function Cabinet({ report, view, onView, open, onOpen, unseen }: Props) {
           const a = after.get(f.name) ?? 0
           const changed = !!report.after && a !== f.series
           const n = showAfter ? a : f.series
+          // After the rules, the red rule stays only where a growing label survives them.
+          const fa = report.after?.families.find((x) => x.name === f.name)
+          const red = showAfter ? !!fa && runaway(fa) : runaway(f)
           return (
             <li key={f.name}>
               <button
                 type="button"
-                className={`drawer${runaway(f) ? ' is-runaway' : ''}${opened?.name === f.name ? ' is-open' : ''}${showAfter && changed ? ' is-changed' : ''}`}
+                className={`drawer${red ? ' is-runaway' : ''}${opened?.name === f.name ? ' is-open' : ''}${showAfter && changed ? ' is-changed' : ''}`}
                 aria-pressed={opened?.name === f.name}
                 onClick={() => onOpen(f.name)}
               >
                 <span className="drawer-code mono">{drawerCode(i)}</span>
                 <span className="holder mono" title={f.name}>
-                  {f.name}
+                  {f.name.split('_').map((part, k) => (
+                    <Fragment key={k}>
+                      {k > 0 && (
+                        <>
+                          _<wbr />
+                        </>
+                      )}
+                      {part}
+                    </Fragment>
+                  ))}
                 </span>
                 <span className="drawer-count mono">
                   {showAfter && changed && <s className="was">{thousands(f.series)}</s>}
@@ -142,8 +155,12 @@ function Drawer({ f, code, after, showAfter, values }: { f: FamilyStat; code: st
                   <th scope="row" className="mono">
                     {l.name}
                   </th>
-                  <td className="num mono">{thousands(l.values)}</td>
-                  <td className="num mono">{l.removes ? thousands(l.removes) : 'none'}</td>
+                  <td className="num mono" data-label="values">
+                    {thousands(l.values)}
+                  </td>
+                  <td className="num mono" data-label="series it makes">
+                    {l.removes ? thousands(l.removes) : 'none'}
+                  </td>
                   <td>{l.unbounded ? <span className="stamp">{l.unbounded.shape === 'name' ? 'per user or request' : SHAPE_TEXT[l.unbounded.shape]}</span> : l.name === 'le' ? 'buckets' : l.name === 'quantile' ? 'quantiles' : 'a fixed set'}</td>
                   <td className="mono examples">{example(l.name).join('  ')}</td>
                 </tr>

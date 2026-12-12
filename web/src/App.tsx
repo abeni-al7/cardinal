@@ -41,21 +41,6 @@ export function App() {
     return new Set(report.counts.families.filter((f) => report.after && (after.get(f.name) ?? 0) !== f.series && !opened.has(f.name)).map((f) => f.name))
   }, [report, opened])
 
-  // The left column scrolls on its own on wide screens; say so until its end is in view.
-  const leftRef = useRef<HTMLDivElement>(null)
-  const [leftEnd, setLeftEnd] = useState(true)
-  const onLeftScroll = useCallback(() => {
-    const el = leftRef.current
-    if (el) setLeftEnd(el.scrollHeight - el.scrollTop - el.clientHeight < 24)
-  }, [])
-  useEffect(() => {
-    const el = leftRef.current
-    if (!el) return
-    const ro = new ResizeObserver(onLeftScroll)
-    ro.observe(el)
-    for (const c of Array.from(el.children)) ro.observe(c)
-    return () => ro.disconnect()
-  }, [onLeftScroll])
 
   useEffect(() => {
     if (!sharedId) return
@@ -159,7 +144,7 @@ export function App() {
             {loadError}
           </p>
         )}
-        <div className="col-left" ref={leftRef} onScroll={onLeftScroll}>
+        <div className="col-left">
           <PagePanel
             text={text}
             report={report}
@@ -188,11 +173,6 @@ export function App() {
               </div>
               {tab === 'share' ? <SharePanel sharedId={sharedId} makeDoc={(title) => toShared(report, title)} /> : <ExplainPanel report={report} onFinding={citeFinding} />}
             </section>
-          )}
-          {!leftEnd && (
-            <button type="button" className="col-more" onClick={() => leftRef.current?.scrollBy({ top: leftRef.current.clientHeight * 0.8, behavior: 'smooth' })}>
-              <ChevronDown size={16} aria-hidden="true" /> More below: the page summary, Share and Explain
-            </button>
           )}
         </div>
         <div className="col-right">

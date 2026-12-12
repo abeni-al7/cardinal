@@ -88,7 +88,7 @@ a {
 }
 
 .tagline {
-  color: var(--brass);
+  color: var(--brass-tint);
   font-size: 0.9375rem;
 }
 
@@ -280,7 +280,7 @@ a {
 
 .code-input {
   display: block;
-  min-height: 260px;
+  height: 200px;
   resize: vertical;
   font: 400 0.8125rem/1.6 var(--mono);
   white-space: pre;
@@ -308,8 +308,8 @@ a {
   margin: var(--s-3) 0 0;
   padding: var(--s-2) var(--s-3);
   list-style: none;
-  border: 1px solid var(--red);
-  background: var(--red-tint);
+  border: 1px solid var(--ink);
+  background: var(--board-2);
   color: var(--ink);
   font-size: 0.875rem;
 }
@@ -338,8 +338,9 @@ a {
 
 .form-error {
   padding: var(--s-2) var(--s-3);
-  border: 1px solid var(--red);
-  background: var(--red-tint);
+  border: 1px solid var(--ink);
+  background: var(--board-2);
+  font-weight: 700;
   color: var(--ink);
 }
 
@@ -902,42 +903,6 @@ a {
   max-width: 90ch;
 }
 
-@media (min-width: 1181px) {
-  /* The inputs stay beside the replay while the findings and suggestion scroll. */
-  .col-left {
-    position: sticky;
-    top: calc(var(--bar-h) + 2px + var(--s-5));
-    max-height: calc(100vh - var(--bar-h) - 2px - var(--s-5) * 2);
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    padding-right: var(--s-1);
-  }
-
-  .col-more {
-    position: sticky;
-    bottom: 0;
-    display: flex;
-    align-items: center;
-    gap: var(--s-2);
-    min-height: 40px;
-    margin-top: calc(var(--s-5) * -1);
-    padding: 0 var(--s-3);
-    border: 0;
-    border-top: 2px solid var(--ink);
-    background: var(--board-2);
-    font-weight: 700;
-    font-size: 0.875rem;
-    text-align: left;
-    cursor: pointer;
-  }
-}
-
-@media (max-width: 1180px) {
-  .col-more {
-    display: none;
-  }
-}
-
 @media (max-width: 1180px) {
   .work {
     grid-template-columns: minmax(0, 1fr);
@@ -1179,7 +1144,7 @@ a {
   background: var(--brass-tint);
   font-size: 0.8125rem;
   line-height: 1.35;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
 }
@@ -1244,6 +1209,10 @@ a {
   grid-area: type;
   color: var(--ink-2);
   font-size: 0.8125rem;
+}
+
+.cabinet > li {
+  display: grid;
 }
 
 /* The opened drawer: its guide cards, one per label. */
@@ -1344,5 +1313,44 @@ a {
 
   .drawer {
     min-height: 100px;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Each label becomes its own guide card rather than a clipped row. */
+  .guide-cards thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .guide-cards tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2px var(--s-3);
+    padding: var(--s-2) 0;
+    border-bottom: 1px solid var(--rule-3);
+  }
+
+  .guide-cards th,
+  .guide-cards td {
+    padding: 0;
+    border: 0;
+    text-align: left;
+  }
+
+  .guide-cards td.num::before {
+    content: attr(data-label) ' ';
+    color: var(--ink-2);
+    font-family: var(--sans);
+  }
+
+  .guide-cards .examples {
+    grid-column: 1 / -1;
+    max-width: none;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 }
