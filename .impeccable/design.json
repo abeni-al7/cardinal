@@ -1,0 +1,578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T17:41:18+00:00",
+  "title": "Design System: Cardinal",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Stack Steel",
+        "canonical": "#e8ebee",
+        "tonalRamp": [
+          "#23262a",
+          "#3b4249",
+          "#525e6a",
+          "#687a8c",
+          "#8896a4",
+          "#aab2bb",
+          "#cdd1d5",
+          "#f1f2f3"
+        ]
+      },
+      "board": {
+        "role": "neutral",
+        "displayName": "Index Stock",
+        "canonical": "#fcfcf8",
+        "tonalRamp": [
+          "#2f2f1d",
+          "#55552f",
+          "#7e7e3e",
+          "#aaaa4b",
+          "#bcbc71",
+          "#caca9b",
+          "#dcdcc6",
+          "#f5f5f0"
+        ]
+      },
+      "board-2": {
+        "role": "neutral",
+        "displayName": "Title Strip",
+        "canonical": "#e3e7ea",
+        "tonalRamp": [
+          "#232729",
+          "#3c4349",
+          "#53606a",
+          "#697d8b",
+          "#8998a4",
+          "#aab4bb",
+          "#cdd2d5",
+          "#f1f2f3"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Cabinet Rule",
+        "canonical": "#7b848c",
+        "tonalRamp": [
+          "#252628",
+          "#3f4246",
+          "#595f64",
+          "#727b83",
+          "#90979d",
+          "#aeb3b7",
+          "#cfd1d3",
+          "#f2f2f3"
+        ]
+      },
+      "rule-2": {
+        "role": "neutral",
+        "displayName": "Card Rule",
+        "canonical": "#c4cbd1",
+        "tonalRamp": [
+          "#242629",
+          "#3c4348",
+          "#545f68",
+          "#6c7c89",
+          "#8b97a2",
+          "#abb3ba",
+          "#ced1d5",
+          "#f2f2f3"
+        ]
+      },
+      "rule-3": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#dfe4e8",
+        "tonalRamp": [
+          "#23272a",
+          "#3b434a",
+          "#51606b",
+          "#677d8e",
+          "#8798a6",
+          "#a9b4bc",
+          "#ccd2d6",
+          "#f1f2f3"
+        ]
+      },
+      "ruling": {
+        "role": "neutral",
+        "displayName": "Card Ruling",
+        "canonical": "#c5d9e8",
+        "tonalRamp": [
+          "#1d2830",
+          "#2e4557",
+          "#3c6381",
+          "#4782ae",
+          "#6e9cbf",
+          "#99b6cc",
+          "#c5d3dd",
+          "#f0f3f5"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ribbon Ink",
+        "canonical": "#1e2226",
+        "tonalRamp": [
+          "#242629",
+          "#3d4248",
+          "#555e68",
+          "#6c7a88",
+          "#8b96a1",
+          "#acb2b9",
+          "#ced1d4",
+          "#f2f2f3"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Faded Ribbon",
+        "canonical": "#4a5259",
+        "tonalRamp": [
+          "#242628",
+          "#3e4347",
+          "#575f66",
+          "#6f7b85",
+          "#8e979f",
+          "#adb3b8",
+          "#ced1d4",
+          "#f2f2f3"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Carbon",
+        "canonical": "#697178",
+        "tonalRamp": [
+          "#252628",
+          "#3f4345",
+          "#595f64",
+          "#727b82",
+          "#90979d",
+          "#afb3b6",
+          "#cfd1d3",
+          "#f2f2f3"
+        ]
+      },
+      "oak": {
+        "role": "primary",
+        "displayName": "Cabinet Oak",
+        "canonical": "#3f2d1f",
+        "tonalRamp": [
+          "#2e251f",
+          "#524032",
+          "#795b43",
+          "#a37552",
+          "#b69277",
+          "#c6b09f",
+          "#dbd0c7",
+          "#f4f2f0"
+        ]
+      },
+      "oak-2": {
+        "role": "primary",
+        "displayName": "Worn Oak",
+        "canonical": "#57402d",
+        "tonalRamp": [
+          "#2d261f",
+          "#514133",
+          "#785c45",
+          "#a07754",
+          "#b49479",
+          "#c5b1a0",
+          "#dad0c8",
+          "#f4f2f0"
+        ]
+      },
+      "sign-text": {
+        "role": "neutral",
+        "displayName": "Sign Text",
+        "canonical": "#fcfcf8",
+        "tonalRamp": [
+          "#2f2f1d",
+          "#55552f",
+          "#7e7e3e",
+          "#aaaa4b",
+          "#bcbc71",
+          "#caca9b",
+          "#dcdcc6",
+          "#f5f5f0"
+        ]
+      },
+      "brass": {
+        "role": "primary",
+        "displayName": "Label Brass",
+        "canonical": "#a8863a",
+        "tonalRamp": [
+          "#312a1b",
+          "#594b2b",
+          "#856d38",
+          "#b59140",
+          "#c4a869",
+          "#cfbd96",
+          "#dfd6c3",
+          "#f5f3ef"
+        ]
+      },
+      "brass-tint": {
+        "role": "primary",
+        "displayName": "Holder Card",
+        "canonical": "#efe3c4",
+        "tonalRamp": [
+          "#332c1a",
+          "#5d4e27",
+          "#8c7331",
+          "#bf9936",
+          "#ccae61",
+          "#d4c191",
+          "#e1d8c1",
+          "#f6f4ef"
+        ]
+      },
+      "lit": {
+        "role": "neutral",
+        "displayName": "Reading Lamp",
+        "canonical": "#d6dde3",
+        "tonalRamp": [
+          "#22272a",
+          "#39434b",
+          "#4f606d",
+          "#647c91",
+          "#8598a8",
+          "#a8b3bd",
+          "#ccd2d6",
+          "#f1f2f3"
+        ]
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Runaway Red",
+        "canonical": "#b8322a",
+        "tonalRamp": [
+          "#341a18",
+          "#602825",
+          "#90322c",
+          "#c5382f",
+          "#d1625c",
+          "#d7928e",
+          "#e3c1bf",
+          "#f6efef"
+        ]
+      },
+      "blue": {
+        "role": "tertiary",
+        "displayName": "Catalogue Ink Blue",
+        "canonical": "#1f4e8c",
+        "tonalRamp": [
+          "#182434",
+          "#243e60",
+          "#2c5791",
+          "#2e70c7",
+          "#5b8ed2",
+          "#8dadd8",
+          "#bfcfe3",
+          "#eff2f6"
+        ]
+      },
+      "blue-tint": {
+        "role": "tertiary",
+        "displayName": "Blue Wash",
+        "canonical": "#dbe5f2",
+        "tonalRamp": [
+          "#1c2531",
+          "#2c3f58",
+          "#395984",
+          "#4273b2",
+          "#6b91c2",
+          "#97afce",
+          "#c4cfde",
+          "#eff2f5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The verdict sentence only."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "\"Cardinal\" in the oak band."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Panel titles in the title strip."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Finding titles, table captions."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, tabular numerals."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Hints, notes, tables, menus, footer."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels and fleet input names."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Verdict cell terms, fact hints, units, drawer type."
+      },
+      "card-title": {
+        "displayName": "Card Title",
+        "purpose": "The opened drawer's family name."
+      },
+      "drawer-count": {
+        "displayName": "Drawer Count",
+        "purpose": "Card count on each drawer front."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Verdict cell numbers."
+      },
+      "holder": {
+        "displayName": "Holder",
+        "purpose": "Metric names on brass holders, breaking at underscores."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "The page textarea and the rules YAML."
+      }
+    },
+    "shadows": [
+      {
+        "name": "drawer-open",
+        "value": "inset 0 0 0 2px var(--brass)",
+        "purpose": "Doubles the opened drawer's brass border; a rule, not elevation."
+      },
+      {
+        "name": "active-tab",
+        "value": "inset 0 -3px 0 var(--ink)",
+        "purpose": "Underline on the active Share/Explain tab."
+      },
+      {
+        "name": "lit-finding",
+        "value": "0 0 0 var(--s-2) var(--lit)",
+        "purpose": "Extends a followed finding's tint into its margin; flat, no blur."
+      }
+    ],
+    "focus": {
+      "value": "outline: 2px solid var(--ink); outline-offset: 2px",
+      "purpose": "All focusable elements."
+    },
+    "selection": {
+      "value": "background var(--lit) with a 1px ink outline at 8px offset",
+      "purpose": "Followed finding; ::selection uses the same tint. The opened drawer uses brass instead."
+    },
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All state transitions."
+      },
+      {
+        "name": "state",
+        "value": "160ms",
+        "purpose": "Button and drawer background/border changes."
+      },
+      {
+        "name": "highlight",
+        "value": "300ms",
+        "purpose": "Followed finding tint."
+      },
+      {
+        "name": "gauge",
+        "value": "320ms",
+        "purpose": "Depth gauge width when counts change."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transitions off, scroll-behavior auto",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "one-column",
+        "value": "1180px"
+      },
+      {
+        "name": "narrow",
+        "value": "760px"
+      },
+      {
+        "name": "guide-cards-stack",
+        "value": "600px"
+      }
+    ],
+    "layout": {
+      "barHeight": "56px",
+      "maxWidth": "1600px",
+      "columns": "4fr 8fr",
+      "verdictColumns": "5fr 7fr",
+      "drawerMinWidth": "168px",
+      "drawerMinHeight": "112px (100px narrow)",
+      "cabinetGap": "6px",
+      "narrowCabinetColumns": "2"
+    },
+    "ruling": {
+      "value": "repeating-linear-gradient(90deg, transparent 0 9px, var(--ruling) 9px 10px)",
+      "purpose": "Index-card ruling inside the depth gauge; the only gradient, hard-stop."
+    }
+  },
+  "components": [
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Primary action on a board: Copy the rules, Make a link, Explain this page.",
+      "html": "<button class=\"ds-btn ds-btn-ink\">Copy the rules</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;font:700 1rem/1.5 var(--sans,'Libre Franklin',sans-serif);cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1))}.ds-btn:focus-visible{outline:2px solid var(--ink,#1e2226);outline-offset:2px}.ds-btn:disabled{opacity:.55;cursor:not-allowed}.ds-btn-ink{background:var(--ink,#1e2226);color:var(--ground,#e8ebee)}.ds-btn-ink:hover:not(:disabled){background:var(--oak-2,#57402d)}"
+    },
+    {
+      "name": "Bar Button",
+      "kind": "button",
+      "refersTo": "button-bar",
+      "description": "Header actions on the oak band: Examples, Share, Explain.",
+      "html": "<div style=\"background:#3f2d1f;padding:8px\"><button class=\"ds-btn ds-btn-bar\">Share</button></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;font:700 1rem/1.5 var(--sans,'Libre Franklin',sans-serif);cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1))}.ds-btn:focus-visible{outline:2px solid var(--ink,#1e2226);outline-offset:2px}.ds-btn:disabled{opacity:.55;cursor:not-allowed}.ds-btn-bar{border-color:var(--brass,#a8863a);color:var(--ground,#e8ebee)}.ds-btn-bar:hover{background:var(--oak-2,#57402d)}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "The one action that shows the rules working: Show the cabinet after the rules.",
+      "html": "<button class=\"ds-btn ds-btn-line\">Show the cabinet after the rules</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;font:700 1rem/1.5 var(--sans,'Libre Franklin',sans-serif);cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1))}.ds-btn:focus-visible{outline:2px solid var(--ink,#1e2226);outline-offset:2px}.ds-btn:disabled{opacity:.55;cursor:not-allowed}.ds-btn-line{border-color:var(--blue,#1f4e8c);color:var(--blue,#1f4e8c)}.ds-btn-line:hover{background:var(--blue-tint,#dbe5f2)}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary, reversible action: Delete link.",
+      "html": "<button class=\"ds-btn ds-btn-quiet\">Delete link</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;font:700 1rem/1.5 var(--sans,'Libre Franklin',sans-serif);cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1))}.ds-btn:focus-visible{outline:2px solid var(--ink,#1e2226);outline-offset:2px}.ds-btn:disabled{opacity:.55;cursor:not-allowed}.ds-btn-quiet{border-color:var(--rule-2,#c4cbd1);color:var(--ink,#1e2226)}.ds-btn-quiet:hover{background:var(--board-2,#e3e7ea)}"
+    },
+    {
+      "name": "Page Input",
+      "kind": "input",
+      "refersTo": "input-page",
+      "description": "The pasted /metrics page, typed face, unwrapped.",
+      "html": "<textarea class=\"ds-code-input\" spellcheck=\"false\"># TYPE http_requests_total counter\nhttp_requests_total{method=\"GET\",code=\"200\"} 1027</textarea>",
+      "css": ".ds-code-input{display:block;width:100%;height:120px;padding:8px 12px;border:1px solid var(--rule,#7b848c);border-radius:0;background:var(--board,#fcfcf8);color:var(--ink,#1e2226);font:400 .8125rem/1.6 var(--mono,'Courier Prime',monospace);white-space:pre;overflow:auto;resize:vertical}.ds-code-input:focus-visible{outline:2px solid var(--ink,#1e2226);outline-offset:2px}"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Flat index-stock board with a full-bleed title strip.",
+      "html": "<section class=\"ds-panel\"><h2 class=\"ds-panel-title\">Fleet</h2><p>Targets that expose this page.</p></section>",
+      "css": ".ds-panel{padding:16px 24px 24px;background:var(--board,#fcfcf8);border:1px solid var(--rule,#7b848c);color:var(--ink,#1e2226);font:400 1rem/1.5 var(--sans,'Libre Franklin',sans-serif)}.ds-panel-title{margin:-16px -24px 16px;padding:8px 24px;border-bottom:1px solid var(--rule,#7b848c);background:var(--board-2,#e3e7ea);font:700 1.1875rem/1.3 var(--sans,'Libre Franklin',sans-serif)}"
+    },
+    {
+      "name": "Drawer Front",
+      "kind": "custom",
+      "refersTo": "drawer",
+      "description": "Signature: one metric family as a drawer in the oak cabinet, with brass holder, code, count, log-scale ruled gauge and type. Red top rule when a growing label splits it; brass when opened.",
+      "html": "<div class=\"ds-cabinet\"><button class=\"ds-drawer is-runaway\"><span class=\"ds-code\">A1</span><span class=\"ds-holder\">http_request_<wbr>duration_<wbr>seconds</span><span class=\"ds-count\">3,264</span><span class=\"ds-gauge\"><span style=\"width:100%\"></span></span><span class=\"ds-type\">histogram</span></button><button class=\"ds-drawer is-open\"><span class=\"ds-code\">A2</span><span class=\"ds-holder\">cart_<wbr>items</span><span class=\"ds-count\">140</span><span class=\"ds-gauge\"><span style=\"width:62%\"></span></span><span class=\"ds-type\">gauge</span></button></div>",
+      "css": ".ds-cabinet{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:6px;padding:6px;background:var(--oak,#3f2d1f)}.ds-drawer{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:'holder holder' 'code count' 'gauge gauge' 'type type';gap:6px 8px;min-height:112px;padding:8px 12px;border:1px solid var(--oak-2,#57402d);border-top:4px solid var(--board-2,#e3e7ea);border-radius:0;background:var(--board,#fcfcf8);color:var(--ink,#1e2226);text-align:left;font:400 1rem/1.5 var(--sans,'Libre Franklin',sans-serif);cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1))}.ds-drawer:hover{background:#fff}.ds-drawer:focus-visible{outline:2px solid var(--ink,#1e2226);outline-offset:2px}.ds-drawer.is-runaway{border-top-color:var(--red,#b8322a)}.ds-drawer.is-open{border-color:var(--brass,#a8863a);box-shadow:inset 0 0 0 2px var(--brass,#a8863a);background:var(--brass-tint,#efe3c4)}.ds-drawer.is-open .ds-holder{background:var(--board,#fcfcf8)}.ds-code{grid-area:code;align-self:center;color:var(--ink-2,#4a5259);font:700 .8125rem var(--mono,'Courier Prime',monospace)}.ds-holder{grid-area:holder;padding:1px 6px;border:1px solid var(--brass,#a8863a);background:var(--brass-tint,#efe3c4);font:400 .8125rem/1.35 var(--mono,'Courier Prime',monospace)}.ds-count{grid-area:count;text-align:right;font:700 1.375rem var(--mono,'Courier Prime',monospace)}.ds-gauge{grid-area:gauge;position:relative;height:8px;border:1px solid var(--rule-2,#c4cbd1);background:repeating-linear-gradient(90deg,transparent 0 9px,var(--ruling,#c5d9e8) 9px 10px)}.ds-gauge span{position:absolute;inset:0 auto 0 0;background:var(--ink-2,#4a5259)}.ds-drawer.is-runaway .ds-gauge span{background:var(--red,#b8322a)}.ds-type{grid-area:type;color:var(--ink-2,#4a5259);font-size:.8125rem}"
+    },
+    {
+      "name": "Segmented Switch",
+      "kind": "nav",
+      "refersTo": "segment-on",
+      "description": "As scraped / After the rules; the After segment turns blue when on.",
+      "html": "<div class=\"ds-seg\"><button class=\"is-on\">As scraped</button><button>After the rules</button></div>",
+      "css": ".ds-seg{display:inline-flex;border:1px solid var(--rule,#7b848c)}.ds-seg button{min-height:34px;padding:0 12px;border:0;border-radius:0;background:var(--board,#fcfcf8);color:var(--ink,#1e2226);font:700 .875rem var(--sans,'Libre Franklin',sans-serif);cursor:pointer}.ds-seg button+button{border-left:1px solid var(--rule,#7b848c)}.ds-seg button.is-on{background:var(--ink,#1e2226);color:var(--board,#fcfcf8)}.ds-seg button.is-on.is-blue{background:var(--blue,#1f4e8c)}.ds-seg button:focus-visible{outline:2px solid var(--ink,#1e2226);outline-offset:2px}"
+    },
+    {
+      "name": "Severity Tag and Stamp",
+      "kind": "chip",
+      "refersTo": "severity-grows",
+      "description": "Severity as a word; red fill only for Grows. The stamp names the shape of runaway values on a guide card.",
+      "html": "<span class=\"ds-sev is-grows\">Grows</span> <span class=\"ds-sev\">Heavy</span> <span class=\"ds-stamp\">UUIDs</span>",
+      "css": ".ds-sev{padding:1px 8px;border:1px solid var(--ink-2,#4a5259);color:var(--ink,#1e2226);font:700 .75rem var(--sans,'Libre Franklin',sans-serif);white-space:nowrap}.ds-sev.is-grows{border-color:var(--red,#b8322a);background:var(--red,#b8322a);color:var(--board,#fcfcf8)}.ds-stamp{display:inline-block;padding:0 6px;border:1.5px solid var(--red,#b8322a);color:var(--red,#b8322a);font:700 .8125rem var(--sans,'Libre Franklin',sans-serif);white-space:nowrap}"
+    },
+    {
+      "name": "Header Band",
+      "kind": "nav",
+      "refersTo": "button-bar",
+      "description": "Sticky oak band with brass rule, drawer-mark wordmark, holder-tint tagline and bar buttons.",
+      "html": "<header class=\"ds-bar\"><span class=\"ds-wordmark\"><svg width=\"26\" height=\"22\" viewBox=\"0 0 26 22\" aria-hidden=\"true\"><rect x=\"1\" y=\"1\" width=\"24\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M1 11h24\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"8\" y=\"4\" width=\"10\" height=\"4\" fill=\"currentColor\"/><rect x=\"8\" y=\"14\" width=\"10\" height=\"4\" fill=\"currentColor\"/></svg>Cardinal</span><span class=\"ds-tag\">See which labels make your metrics series</span></header>",
+      "css": ".ds-bar{display:flex;align-items:center;gap:24px;min-height:56px;padding:0 24px;background:var(--oak,#3f2d1f);color:var(--ground,#e8ebee);border-bottom:2px solid var(--brass,#a8863a)}.ds-wordmark{display:inline-flex;align-items:center;gap:8px;font:700 1.625rem/1 var(--sans,'Libre Franklin',sans-serif)}.ds-wordmark svg{color:var(--sign-text,#fcfcf8)}.ds-tag{color:var(--brass-tint,#efe3c4);font:400 .9375rem var(--sans,'Libre Franklin',sans-serif)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Catalogue Cabinet",
+    "overview": "Cardinal draws a Prometheus metrics page as the card catalogue of a library reading room. Every series is one index card, every metric family is a drawer, and every label is a field typed on the cards. The room is steel-grey stacks; the cabinet is dark oak with a brass label holder on every drawer; the cards are white index stock with pale blue ruling. A field that behaves like an accession number gives every card its own value and the drawer overflows; that drawer carries the red top rule a catalogue card uses for its heading.\n\nThe surface is dense and working, not decorative. A 4/8 split puts the typed inputs (the page, the fleet, the page summary, share and explain) on the left and the reading on the right (verdict band, cabinet, findings, rules). Every count recounts as the page or the fleet changes. Panels are flat white boards with 1px rules and a grey title strip; nothing floats, nothing is rounded, nothing glows. Words are set in Libre Franklin; anything the machine typed (metric and label names, counts, drawer codes, rules) is set in Courier Prime, the typewriter face of a catalogue card.\n\nThe world rejects the category default named in the direction: a dark observability dashboard of bar charts and donut charts. Depth is told by the oak frame and the ruled gauge, not by charts.",
+    "keyCharacteristics": [
+      "Pale steel ground, white boards, 1px grey rules, square corners everywhere.",
+      "One oak element per region: the header band and the cabinet frame; brass marks drawer labels and the opened drawer only.",
+      "Red is spent only on runaway labels; ink blue only on the suggested rules and the counts after them.",
+      "Two faces, two weights in use (400 and 700): Libre Franklin for words, Courier Prime for anything typed.",
+      "The cabinet is a whole-cell grid of drawer fronts with a log-scale depth gauge; only the opened drawer is shown in full."
+    ],
+    "rules": [
+      {
+        "name": "The One Meaning Rule",
+        "body": "Each signal colour owns one meaning: red for a label that grows with traffic, blue for the rules and what they produce, brass for drawer labels and the opened drawer. After the rules, the red rule is recomputed and stays only where a growing label survives them.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Error Rule",
+        "body": "Parse problems and form errors are an ink-bordered title-strip box with ink text, never red. Red is not an error colour in this system.",
+        "section": "colors"
+      },
+      {
+        "name": "The Grey Selection Rule",
+        "body": "A followed item (a finding opened from a drawer or cited by Explain) is marked with the lit tint, a lit spread and a 1px ink outline. Selection is never a signal colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Typed Card Rule",
+        "body": "Metric names, label names, counts, drawer codes (A1, B2), finding numbers (F1) and rules are set in Courier Prime. Sentences, labels and headings are set in Libre Franklin. A name never appears in the sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Underscore Break Rule",
+        "body": "Long metric names break only after an underscore (a `<wbr>` after each `_`), never mid-word and never clipped.",
+        "section": "typography"
+      },
+      {
+        "name": "The Whole Drawer Rule",
+        "body": "The cabinet is an auto-fill grid of whole drawers at least 168px wide with 6px oak gaps. It reflows by whole drawers; a drawer is never cropped or scrolled sideways.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Room Rule",
+        "body": "Surfaces never lift. A state is shown by a rule, a tint or brass, never by a shadow with blur.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep red for labels that grow with traffic and the things that name them (drawer top rule and gauge, guide-card name and stamp, \"Grows\" tag, the growing verdict).",
+      "**Do** recompute the red rule after the rules are applied; a drawer whose growing label the rules remove loses its red.",
+      "**Do** set every metric name, label name, count, drawer code and rule in Courier Prime, and every sentence in Libre Franklin.",
+      "**Do** put every count after the rules in ink blue beside the struck-through old count, in the same place as the old one.",
+      "**Do** mark a followed finding with the lit tint and a 1px ink outline, and an opened drawer with brass.",
+      "**Do** keep panels flat and square: 1px cabinet rule, index-stock fill, title-strip heading band.",
+      "**Do** tell severity with a word (\"Grows\", \"Heavy\", \"Unread\", \"Note\") as well as colour.",
+      "**Do** honour reduced motion: transitions off and scrolling instant under `prefers-reduced-motion: reduce`."
+    ],
+    "donts": [
+      "**Don't** use red for errors, warnings, emphasis or decoration; parse problems and form errors are ink on title strip.",
+      "**Don't** use blue for links, selection or ordinary actions; it belongs to the rules and their results.",
+      "**Don't** put brass on anything but drawer labels, the opened drawer, the header rule and bar buttons, the menu top rule and the drop target.",
+      "**Don't** round corners or add blurred shadows; the one round form is the unseen-change dot.",
+      "**Don't** use tonal gradients; the gauge's hard-stop ruling is the only repeating gradient.",
+      "**Don't** replace the cabinet with bar or donut charts, or turn the surface into a dark dashboard.",
+      "**Don't** clip or ellipsize a metric name on a drawer front; break it at underscores.",
+      "**Don't** introduce font weights other than 400 and 700; only those are loaded."
+    ]
+  }
+}

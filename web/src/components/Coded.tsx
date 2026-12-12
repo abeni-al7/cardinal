@@ -1,4 +1,4 @@
-/** Finding text marks schedules, times and commands with backticks; set those in the data face. */
+/** Finding text marks metric names, labels and rules with backticks; set those in the data face. */
 export function Coded({ text }: { text: string }) {
   const parts = text.split('`')
   return (

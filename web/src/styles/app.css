@@ -258,7 +258,7 @@ a {
 .field-label {
   display: block;
   margin: var(--s-4) 0 var(--s-1);
-  font-weight: 600;
+  font-weight: 700;
   font-size: 0.9375rem;
 }
 
@@ -316,7 +316,7 @@ a {
 
 .problems .mono {
   color: var(--ink);
-  font-weight: 600;
+  font-weight: 700;
   margin-right: var(--s-1);
 }
 
@@ -375,10 +375,6 @@ a {
   text-align: right;
 }
 
-.is-strong {
-  font-weight: 700;
-}
-
 .is-blue {
   color: var(--blue);
 }
@@ -412,14 +408,6 @@ a {
 
 .verdict.is-problem .verdict-word h2 {
   color: var(--red);
-}
-
-.verdict.is-blank {
-  grid-template-columns: 1fr;
-}
-
-.verdict.is-blank .verdict-word {
-  border-right: 0;
 }
 
 .verdict-cells {
@@ -458,10 +446,6 @@ a {
 
 .verdict-cells dd.is-prose {
   font: 700 0.9375rem/1.35 var(--sans);
-}
-
-.verdict-cells dd.is-red {
-  color: var(--red);
 }
 
 /* Cabinet */
@@ -516,11 +500,6 @@ a {
 
 /* Inputs */
 
-.fact-grid {
-  display: grid;
-  gap: 0;
-}
-
 .fact {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 7.5rem 5.5rem;
@@ -565,21 +544,6 @@ a {
   font-size: 0.8125rem;
 }
 
-.fact-from {
-  font-size: 0.8125rem;
-  color: var(--ink-2);
-}
-
-.fact-from.is-assumed {
-  font-style: italic;
-}
-
-.fact-from.is-typed,
-.fact-from.is-annotation {
-  color: var(--ink);
-  font-weight: 700;
-}
-
 .summary-list {
   display: grid;
   margin: 0;
@@ -601,21 +565,6 @@ a {
 .summary-list dd {
   margin: 0;
   font-size: 0.8125rem;
-}
-
-.summary-list dd.is-red {
-  color: var(--red);
-  font-weight: 600;
-}
-
-.picker select {
-  min-height: 40px;
-  padding: 0 var(--s-3);
-  border: 1px solid var(--brass);
-  border-radius: 0;
-  background: var(--oak);
-  color: var(--sign-text);
-  font: 600 0.875rem var(--mono);
 }
 
 .visually-hidden {
@@ -649,27 +598,6 @@ a {
   color: var(--blue);
   font-size: 0.8125rem;
   line-height: 1.55;
-}
-
-.check-list {
-  margin: var(--s-3) 0 0;
-  padding: var(--s-2) var(--s-3) var(--s-2) var(--s-5);
-  border: 1px solid var(--rule);
-  background: var(--board-2);
-  font-size: 0.875rem;
-}
-
-.finding-fields {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--s-1);
-}
-
-.field-tag {
-  padding: 0 6px;
-  border: 1px solid var(--rule-2);
-  font-size: 0.75rem;
 }
 
 /* Findings */
@@ -716,7 +644,7 @@ a {
 
 .finding-n {
   color: var(--ink-2);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .sev {
@@ -760,24 +688,6 @@ a {
   max-width: 82ch;
   margin-bottom: var(--s-3);
   color: var(--ink-2);
-}
-
-.change-table td.field {
-  width: 34%;
-  overflow-wrap: anywhere;
-}
-
-.change-table td.val {
-  width: 1%;
-  white-space: nowrap;
-}
-
-.change-table td.why {
-  color: var(--ink-2);
-}
-
-.change-arrow {
-  display: none;
 }
 
 .btn-row {
@@ -1012,13 +922,6 @@ a {
     border-bottom: 1px solid var(--rule);
   }
 
-  .story-tabs {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .fact-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1030,46 +933,6 @@ a {
   *::before,
   *::after {
     transition: none !important;
-  }
-}
-
-@media (max-width: 760px) {
-  /* The changes stack: field, then now and suggested, then why. */
-  .change-table thead {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
-  }
-
-  .change-table tr {
-    display: grid;
-    grid-template-columns: auto auto minmax(0, 1fr);
-    align-items: baseline;
-    gap: 2px var(--s-2);
-    padding: var(--s-2) 0;
-    border-bottom: 1px solid var(--rule-3);
-  }
-
-  .change-table td {
-    padding: 0;
-    border: 0;
-  }
-
-  .change-table td.field,
-  .change-table td.why {
-    grid-column: 1 / -1;
-    width: auto;
-  }
-
-  .change-table td.field {
-    font-weight: 600;
-  }
-
-  .change-arrow {
-    display: inline;
-    color: var(--ink-3);
   }
 }
 
@@ -1106,7 +969,7 @@ a {
 }
 
 .drawer:hover {
-  background: #ffffff;
+  background: var(--lit);
 }
 
 .drawer.is-runaway {
@@ -1114,13 +977,11 @@ a {
 }
 
 .drawer.is-open {
-  border-color: var(--brass);
+  border-right-color: var(--brass);
+  border-bottom-color: var(--brass);
+  border-left-color: var(--brass);
   box-shadow: inset 0 0 0 2px var(--brass);
   background: var(--brass-tint);
-}
-
-.drawer.is-open.is-runaway {
-  border-top-color: var(--red);
 }
 
 .drawer.is-open .holder {
@@ -1157,7 +1018,7 @@ a {
 }
 
 .was {
-  color: var(--ink-3);
+  color: var(--ink-2);
   font-size: 0.9375rem;
   font-weight: 400;
 }

@@ -24,7 +24,6 @@
 
   /* Each colour owns one meaning: red for runaway labels, blue for the rules and the counts after them. */
   --red: #b8322a;
-  --red-tint: #f6dcd8;
   --blue: #1f4e8c;
   --blue-tint: #dbe5f2;
 

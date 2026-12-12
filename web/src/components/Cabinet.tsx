@@ -59,6 +59,7 @@ export function Cabinet({ report, view, onView, open, onOpen, unseen }: Props) {
                 onClick={() => onOpen(f.name)}
               >
                 <span className="drawer-code mono">{drawerCode(i)}</span>
+                {red && <span className="visually-hidden">Keeps growing. </span>}
                 <span className="holder mono" title={f.name}>
                   {f.name.split('_').map((part, k) => (
                     <Fragment key={k}>
@@ -74,7 +75,7 @@ export function Cabinet({ report, view, onView, open, onOpen, unseen }: Props) {
                 <span className="drawer-count mono">
                   {showAfter && changed && <s className="was">{thousands(f.series)}</s>}
                   <span className={showAfter && changed ? 'is-blue' : ''}>{thousands(n)}</span>
-                  {showAfter && changed && unseen.has(f.name) && <span className="dot" aria-label="changed, not yet opened" />}
+                  {showAfter && changed && unseen.has(f.name) && <span className="dot" role="img" aria-label="changed, not yet opened" />}
                 </span>
                 <span className="gauge" aria-hidden="true">
                   <span className="gauge-fill" style={{ width: `${depth(n, most) * 100}%` }} />
