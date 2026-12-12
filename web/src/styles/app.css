@@ -1137,16 +1137,12 @@ a {
 
 .holder {
   grid-area: holder;
-  display: -webkit-box;
-  overflow: hidden;
   padding: 1px 6px;
   border: 1px solid var(--brass);
   background: var(--brass-tint);
   font-size: 0.8125rem;
   line-height: 1.35;
   overflow-wrap: break-word;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
 }
 
 .drawer-count {
